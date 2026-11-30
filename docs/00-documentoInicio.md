@@ -10,7 +10,7 @@
 |---|---|
 | **Nombre** (real o alias, como prefieras) | Nacho Fernández Álvarez |
 | **Usuario de GitHub** | nachofernandez4 |
-| **Repositorio del proyecto** | Pendiente (se creará y enlazará tras la aprobación inicial del tutor) |
+| **Repositorio del proyecto** | https://github.com/nachofernandez4/ProyectoNacho/tree/main |
 | **Ciclo y curso** | DAW, 2.º · curso 2026-27 |
 | **Fecha** | 2026-11-17 |
 
